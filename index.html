@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cartão de País</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <h1 id="cadt-text">Cartão de País</h1>
+    <form method="get" action="./pages/cep.php" id="forms">
+        <div id="form">
+            <div id="opcoes">
+                <h1 id="text">Consulte seu país</h1>
+                <p><label for="paisBuscado" class="forms__label">Selecione o país:</label></p>
+                <p><select name="paisBuscado" id="paisBuscado">
+                        <option value="">Escolha um país</option>
+                        <option value="Brazil">Brasil</option>
+                        <option value="Argentina">Argentina</option>
+                        <option value="Portugal">Portugal</option>
+                        <option value="United States">Estados Unidos</option>
+                        <option value="Japan">Japão</option>
+                        <option value="South Africa">África do Sul</option>
+                        <option value="France">França</option>
+                        <option value="Germany">Alemanha</option>
+                    </select></p>
+            </div>
+
+            <button type="submit" id="bntsub">Buscar</button>
+        </div>
+    </form>
+</body>
+
+</html>
